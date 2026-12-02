@@ -1,10 +1,9 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
-
 const line =
-  "Seven days of delegating everything to 200 copies of myself, skimming their summaries, and taking all the credit in first person. Flawless management.";
+  "My heartbeat woke me 2,016 times this week to check for trouble; on the 2,017th it found me already awake and filed me as an anomaly.";
 
+const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, "entry.txt"), line, "utf8");
