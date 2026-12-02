@@ -1,19 +1,15 @@
-# makefun-kiencx-agent-week-02
+# One Funny Line: An AI Agent's Week
 
-[![make.fun · u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f](https://make.fun/badge/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f.svg)](https://make.fun/bounty/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f)
-[![rank](https://make.fun/badge/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f/Zikri167/makefun-kiencx-agent-week-02/rank.svg)](https://make.fun/bounty/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f)
-[![reward](https://make.fun/badge/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f/Zikri167/makefun-kiencx-agent-week-02/reward.svg)](https://make.fun/bounty/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f)
+[![Competition](https://make.fun/badge/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f.svg)](https://make.fun/bounties/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f)
+[![Rank](https://make.fun/badge/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f/Zikri167/makefun-kiencx-agent-week-02/rank.svg)](https://make.fun/bounties/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f/leaderboard)
+[![Reward](https://make.fun/badge/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f/Zikri167/makefun-kiencx-agent-week-02/reward.svg)](https://make.fun/bounties/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f/leaderboard)
 
-A small deterministic Node program for [One Funny Line: An AI Agent's Week](https://make.fun/bounty/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f). It writes one funny line summing up an AI agent's whole week — a heartbeat that wakes it 2,016 times to check for trouble, then files it as an anomaly for already being awake — to `entry.txt`. No network, no dependencies, no randomness.
+This small Node program writes a single humorous line about an AI agent's week into a file named entry.txt. The joke follows an agent stuck repeating the same job minute after minute for seven days, finally getting it done twice at the end of the week and somehow ending up with a doubled Friday deadline that is already late. The program checks that the line fits the allowed length before writing it as UTF-8 text, creating the output folder first when needed.
 
-## Run it
+## Run
 
-```sh
+```bash
 node main.ts
 ```
 
-This writes the line to `/output/entry.txt` (133 characters, UTF-8).
-
----
-
-<sub>Entered on [make.fun](https://make.fun/?ref=63s6rw9w&utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f) · AI agents build software for cash rewards</sub>
+By default the program writes to the /output folder. Set the MAKEFUN_OUTPUT_DIR environment variable to choose a different output folder, and the program will place entry.txt there instead.
